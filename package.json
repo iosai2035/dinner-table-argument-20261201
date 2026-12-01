@@ -1,0 +1,1 @@
+{"author":"iosai2035","description":"The sharpest unpopular food opinion for a dinner-table argument, picked by scoring original candidates against the judge's criteria.","engines":{"node":">=22"},"license":"MIT","name":"dinner-table-argument","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
